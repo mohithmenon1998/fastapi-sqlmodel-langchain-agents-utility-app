@@ -1,0 +1,21 @@
+[project]
+name = "agents-tutorial"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ddgs>=9.9.3",
+    "fastapi>=0.123.9",
+    "jwt>=1.4.0",
+    "langchain>=1.1.2",
+    "langchain-chroma>=1.0.0",
+    "langchain-community>=0.4.1",
+    "langchain-ollama>=1.0.0",
+    "langgraph>=1.0.4",
+    "langgraph-supervisor>=0.0.31",
+    "psycopg[binary]>=3.3.1",
+    "requests>=2.32.5",
+    "sqlmodel>=0.0.27",
+    "uvicorn[standard]>=0.38.0",
+]
